@@ -1,0 +1,9 @@
+{
+  "/gnss": {
+    "target": "https://gnssplanningbeta.azurewebsites.net",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": { "^/gnss": "" }
+  }
+}

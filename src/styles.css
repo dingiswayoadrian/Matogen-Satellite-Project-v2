@@ -1,0 +1,54 @@
+@import "leaflet/dist/leaflet.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #030712;
+    color: white;
+  }
+
+  body {
+    @apply bg-background text-white font-normal text-base antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2.5 px-4 rounded-lg transition-colors duration-200 text-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-700 hover:bg-gray-600 text-white font-medium py-2.5 px-4 rounded-lg transition-colors duration-200 text-sm;
+  }
+
+  .card {
+    @apply bg-gray-900/50 backdrop-blur-sm border border-border rounded-xl shadow-lg;
+  }
+
+  .input {
+    @apply bg-gray-800 border border-border rounded-lg px-3 py-2 text-sm text-white placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+
+  .table-header {
+    @apply bg-gray-800 text-gray-300 font-medium text-xs uppercase tracking-wide;
+  }
+
+  .table-row {
+    @apply hover:bg-background-hover transition-colors duration-150;
+  }
+
+  .sidebar-link {
+    @apply block px-4 py-2.5 text-sm rounded-lg hover:bg-background-hover transition-colors duration-200 font-medium;
+  }
+
+  .sidebar-link.active {
+    @apply bg-primary-600 text-white;
+  }
+}
